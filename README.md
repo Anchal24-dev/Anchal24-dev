@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-A8C6E8?style=for-the-badge)](https://linkedin.com/in/anchal-upadhyay-177739249)
 [![Portfolio](https://img.shields.io/badge/Portfolio-B8D8BA?style=for-the-badge)](https://smportfolio.xyz/anchal-upadhyay)
-[![Email](https://img.shields.io/badge/Email-F4B6C2?style=for-the-badge&logo=gmail&logoColor=333333)](mailto:anchal24f@gmail.com)
+[![Email](https://img.shields.io/badge/Email-F4B6C2?style=for-the-badge&logo=gmail&logoColor=333333)](mailto:upadhyayanchal957@gmail.com)
 
 </div>
 
