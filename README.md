@@ -37,11 +37,11 @@ Software Developer with 3+ years of experience building web applications for gov
 </tr>
 <tr>
 <td valign="top"><h3>🏠 <a href="https://upavponline.in/fcfs/viewsch">Property Allotment</a></h3>Online booking and allotment letters<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
-<td valign="top"><h3>📋 Enforcement System</h3>Case tracking and field inspection<br><b>Tech:</b> ASP.NET MVC, JavaScript</td>
+<td valign="top"><h3>📋 <a href="https://uphdbonline.in/Enforcementwebapp">Enforcement System</a></h3>Case tracking and field inspection<br><b>Tech:</b> ASP.NET MVC, JavaScript</td>
 </tr>
 <tr>
 <td valign="top"><h3>🎪 <a href="https://upavponline.in/rsac">Community Center</a></h3>Booking, payment and cancellation<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
-<td valign="top"><h3>🔑 Single Sign-On</h3>One login for multiple applications<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
+<td valign="top"><h3>🔑 <a href="https://uphdbonline.in/SSo_New">Single Sign-On</a></h3>One login for multiple applications<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
 </tr>
 <tr>
 <td valign="top"><h3>🏛️ Nagar Palika Mohoba</h3>Property tax and revenue portal<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
