@@ -11,7 +11,7 @@
 </div>
 
 ## 👩‍💻 About Me
-Software Developer with 3+ years of experience building web applications for government and enterprise clients. I have worked on 9 projects (7 company, 2 personal). Based in Lucknow, India.
+Software Developer with 3+ years of experience building web applications for government and enterprise clients. I have worked on 9+ projects (7 company, 2 personal). Based in Lucknow, India.
 
 ## 🔧 What I Specialize In
 - 🔁 Role-based, multi-level approval workflows
