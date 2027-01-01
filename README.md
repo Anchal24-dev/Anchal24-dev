@@ -32,8 +32,8 @@ Software Developer with 3+ years of experience building web applications for gov
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>🛡️ <a href="https://crpf.mha.gov.in/">CRPF Website</a></h3>Website content management<br><b>Tech:</b> ASP.NET Core, SQL Server</td>
-<td width="50%" valign="top"><h3>🛣️ <a href="https://yamunaexpresswayauthority.com">Yamuna Expressway</a></h3>Authority website CMS (in progress)<br><b>Tech:</b> ASP.NET Core, EF</td>
+<td width="50%" valign="top"><h3>🛡️ <a href="https://crpf.mha.gov.in/">CRPF Website</a></h3>Website content management<br><b>Tech:</b> ASP.NET Core, SQL Server<br>&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;</td>
+<td width="50%" valign="top"><h3>🛣️ <a href="https://yamunaexpresswayauthority.com">Yamuna Expressway</a></h3>Authority website CMS (in progress)<br><b>Tech:</b> ASP.NET Core, EF<br>&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;</td>
 </tr>
 <tr>
 <td valign="top"><h3>🏠 <a href="https://upavponline.in/fcfs/viewsch">Property Allotment</a></h3>Online booking and allotment letters<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
@@ -53,8 +53,8 @@ Software Developer with 3+ years of experience building web applications for gov
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>🏥 Hospital Management</h3>Patients, appointments and billing<br><b>Tech:</b> ASP.NET Core, SQL Server</td>
-<td width="50%" valign="top"><h3>🎓 College ERP</h3>Admission to certificates<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
+<td width="50%" valign="top"><h3>🏥 Hospital Management</h3>Patients, appointments and billing<br><b>Tech:</b> ASP.NET Core, SQL Server<br>&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;</td>
+<td width="50%" valign="top"><h3>🎓 College ERP</h3>Admission to certificates<br><b>Tech:</b> ASP.NET MVC, SQL Server<br>&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;&#10240;</td>
 </tr>
 </table>
 
