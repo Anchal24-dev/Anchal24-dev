@@ -28,44 +28,35 @@ Software Developer with 3+ years of experience building web applications for gov
 | Python Intern | HCL, Lucknow | Aug 2022 - Oct 2022 |
 
 ## 🚀 Company Projects
-*Source code is private and belongs to the respective organisations.*
+<i>Source code is private and belongs to the respective organisations.</i>
 
-### 🛡️ [CRPF Website](https://crpf.mha.gov.in/)
-Content management for website menus, pages and content.<br>
-**Tech:** ASP.NET Core, C#, SQL Server
-
-### 🛣️ [Yamuna Expressway Authority Website](https://yamunaexpresswayauthority.com)
-CMS for the Authority's official website (in progress).<br>
-**Tech:** ASP.NET Core, Entity Framework, SQL Server
-
-### 🏠 [UPAVP Property Allotment Portal](https://upavponline.in/fcfs/viewsch)
-Online property search, booking, approval and allotment letters.<br>
-**Tech:** ASP.NET MVC, C#, SQL Server
-
-### 📋 Enforcement Case Management System
-Case tracking and field inspection workflow.<br>
-**Tech:** ASP.NET MVC, C#, SQL Server, JavaScript
-
-### 🎪 [Community Center Booking](https://upavponline.in/rsac)
-Online booking, payment, rescheduling and cancellation.<br>
-**Tech:** ASP.NET MVC, C#, SQL Server
-
-### 🔑 Single Sign-On Portal
-One login for multiple internal applications.<br>
-**Tech:** ASP.NET MVC, C#, SQL Server
-
-### 🏛️ Nagar Palika Mohoba
-Property tax collection and revenue tracking.<br>
-**Tech:** ASP.NET MVC, C#, SQL Server
+<table>
+<tr>
+<td width="50%" valign="top"><h3>🛡️ <a href="https://crpf.mha.gov.in/">CRPF Website</a></h3>Website content management<br><b>Tech:</b> ASP.NET Core, SQL Server</td>
+<td width="50%" valign="top"><h3>🛣️ <a href="https://yamunaexpresswayauthority.com">Yamuna Expressway</a></h3>Authority website CMS (in progress)<br><b>Tech:</b> ASP.NET Core, EF</td>
+</tr>
+<tr>
+<td valign="top"><h3>🏠 <a href="https://upavponline.in/fcfs/viewsch">Property Allotment</a></h3>Online booking and allotment letters<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
+<td valign="top"><h3>📋 Enforcement System</h3>Case tracking and field inspection<br><b>Tech:</b> ASP.NET MVC, JavaScript</td>
+</tr>
+<tr>
+<td valign="top"><h3>🎪 <a href="https://upavponline.in/rsac">Community Center</a></h3>Booking, payment and cancellation<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
+<td valign="top"><h3>🔑 Single Sign-On</h3>One login for multiple applications<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
+</tr>
+<tr>
+<td valign="top"><h3>🏛️ Nagar Palika Mohoba</h3>Property tax and revenue portal<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
+<td></td>
+</tr>
+</table>
 
 ## 🌱 Personal Projects
-### 🏥 Hospital Management System
-Patient registration, appointments, billing and role-based dashboards.<br>
-**Tech:** ASP.NET Core, C#, SQL Server
 
-### 🎓 University / College ERP
-Fees, transport, admission, attendance, exams and certificates.<br>
-**Tech:** ASP.NET MVC, C#, SQL Server
+<table>
+<tr>
+<td width="50%" valign="top"><h3>🏥 Hospital Management</h3>Patients, appointments and billing<br><b>Tech:</b> ASP.NET Core, SQL Server</td>
+<td width="50%" valign="top"><h3>🎓 College ERP</h3>Admission to certificates<br><b>Tech:</b> ASP.NET MVC, SQL Server</td>
+</tr>
+</table>
 
 ## 🛠 Tech Stack
 ![C#](https://img.shields.io/badge/C%23-B8D8BA?style=for-the-badge&logo=csharp&logoColor=333333)
